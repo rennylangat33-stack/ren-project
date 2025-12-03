@@ -2,7 +2,7 @@
   <div class="min-h-screen bg-gray-50 text-gray-800 p-8 flex items-center justify-center">
     <div class="max-w-2xl w-full bg-white shadow-xl rounded-2xl p-8 space-y-6">
       <header class="text-center space-y-2">
-        <h1 class="text-4xl font-bold">Renny Langat</h1>
+        <h1 class="text-4xl font-bold">Renny Langat 9</h1>
         <p class="text-gray-500">Front-End Developer</p>
       </header>
 
